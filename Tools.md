@@ -15,3 +15,9 @@
 * Firebase
 * AsyncTask
 * Github and Git
+
+**Educational Tools**
+* The Confucius Institute
+* Seidenberg School of Computer Science and Information Systems
+* Google Developers site 
+* Stack Overflow
