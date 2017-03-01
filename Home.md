@@ -19,7 +19,7 @@ Junior, BS CS, cb52337n@pace.edu
 
 Junior, CS B.S, zakiya.l.sims@pace.edu 
 
-[Architecture and Design](https://github.com/paceuniversity/CS3892017teamZACS/wiki/Architecture-and-Design)
+## [Architecture and Design](https://github.com/paceuniversity/CS3892017teamZACS/wiki/Architecture-and-Design)
 
 [Design](https://github.com/paceuniversity/CS3892017teamZACS/wiki/Content)
 
