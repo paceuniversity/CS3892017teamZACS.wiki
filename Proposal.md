@@ -2,7 +2,7 @@
 
 Greenr
 
-**What is the app you want to develop? (Description in less than 250 words)**
+**What is the app you want to develop?**
 
 We are aiming to develop an app that assists its users in embracing the green energy revolution. Our app will help users service their electric vehicle by locating charging and servicing stations. Users will be able to see the available charging stations in their area and then find their way there by way of a map.  
 
