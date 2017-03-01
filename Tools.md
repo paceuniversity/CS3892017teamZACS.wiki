@@ -1,6 +1,6 @@
 **Communication Tools**
 * Slack
-* Facebook Messenger 
+* Facebook Messenger  
 
 **Product Management Tools**
 * Google Services
@@ -14,10 +14,14 @@
 * XML
 * Firebase
 * AsyncTask
-* Github and Git
+* Github and Git          
 
 **Educational Tools**
 * The Confucius Institute
 * Seidenberg School of Computer Science and Information Systems
 * Google Developers site 
 * Stack Overflow
+
+![](https://github.com/zak1019010/greenr/blob/master/slackLogo.png) 
+![](https://github.com/zak1019010/greenr/blob/master/GitHub-Mark.png)
+![](https://github.com/zak1019010/greenr/blob/master/Android.png)
