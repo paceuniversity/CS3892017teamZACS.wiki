@@ -5,7 +5,8 @@
 * “When plug-in hybrid owners decide whether to use electricity or gasoline, the determining factor is charging facilities,” Dong Yang.
 * Tesla has made a big commitment to China and is backing that up with a new deal to set up 400 new charging stations across the country
 * Some have taken the charging issue into their own hands. In July, a Model S-owning businessman named Zong Yi paid for the installation of 16 charging stations along a 3,750-mile route from Beijing to Guangzhou.
-
+* http://www.chinadaily.com.cn/business/motoring/2016-09/13/content_26781108.htm
+*  National Development and Reform Commission (NDRC) data showed that there were about 81,000 public charging stations in China as of the end of June, up 65 percent compared with the end of last year.
 
 
 _**Important Links**_
