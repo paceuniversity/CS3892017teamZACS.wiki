@@ -1,0 +1,16 @@
+**Communication Tools**
+* Slack
+* Facebook Messenger 
+
+**Product Management Tools**
+* Google Services
+   * Google Docs
+   * Google Translator 
+   * Google Calendar 
+
+**Technical Tools**
+* Android Studio
+* Java 7
+* XML
+* Firebase
+* AsyncTask
