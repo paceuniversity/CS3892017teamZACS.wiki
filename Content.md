@@ -1,4 +1,10 @@
 
+Content
+China came up with a significant plan to adopt 5 million electric cars. The issue now is how to supply enough charging stations to fuel the cars
+Using the nearest public charging station means driving 5 kilometers (3 miles) and paying cash. With gas prices expected to tumble with the almost 40 percent plunge in crude-oil since June, there will even less incentive to charge his Qin sedan.” 
+“When plug-in hybrid owners decide whether to use electricity or gasoline, the determining factor is charging facilities,” Dong Yang.
+Tesla has made a big commitment to China and is backing that up with a new deal to set up 400 new charging stations across the country
+Some have taken the charging issue into their own hands. In July, a Model S-owning businessman named Zong Yi paid for the installation of 16 charging stations along a 3,750-mile route from Beijing to Guangzhou.
 _**Important Links**_
 * http://www.greencarreports.com/news/1099062_tesla-starts-charging-for-charging-in-china-superchargers-still-free-for-owners
 * http://www.autoblog.com/2014/07/25/a-window-into-chinas-low-speed-electric-vehicle-revolution/
