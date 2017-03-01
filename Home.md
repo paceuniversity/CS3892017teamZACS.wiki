@@ -12,6 +12,9 @@ Senior, BA CS, al35339n@pace.edu
 **Zakiya Sims** - Developer 
 Junior, CS B.S, zakiya.l.sims@pace.edu 
 
+## Description
+Greenr is a mobile application designed to aid users in utilizing green energy and proactive environmental practices.  Greenr will be made with a strong inclination towards electric vehicle usage, which is becoming popular in China.  The app will be made to locate nearby charging stations, servicing stations, and provide tips and informative pieces. 
+
 ## [Architecture and Design](https://github.com/paceuniversity/CS3892017teamZACS/wiki/Architecture-and-Design)
 
 ## [Design](https://github.com/paceuniversity/CS3892017teamZACS/wiki/Content)
