@@ -30,28 +30,28 @@ Viewpoint structuring
           Station geographic location
           Request for contact info
 Reference: User
-Attributes: Geographic location, favorite stations
-Events: Load location, search for stations, select station, display favorite stations
-Services: Route to station, display station info, display favorite stations 
-Sub VPs: none
+* Attributes: Geographic location, favorite stations
+* Events: Load location, search for stations, select station, display favorite stations
+* Services: Route to station, display station info, display favorite stations 
+* Sub VPs: none
 
 Reference: Route to station 
-Rationale: This service finds a path to a selected station 
-Specification: This is performed upon selecting the route option from a selected station
-VPs: User
-Non Functional requirements: Load route in as little time as possible
+* Rationale: This service finds a path to a selected station 
+* Specification: This is performed upon selecting the route option from a selected station
+* VPs: User
+* Non Functional requirements: Load route in as little time as possible
 
 Reference: Display station info 
-Rationale: Display info for user to view
-Specification: This action is performed when a station is selected. From here the user can find a route to selected station
-VPs: User
-Non Functional requirements: Load station info in as little time as possible
+* Rationale: Display info for user to view
+* Specification: This action is performed when a station is selected. From here the user can find a route to selected station
+* VPs: User
+* Non Functional requirements: Load station info in as little time as possible
 
 Reference: Display favorite stations 
-Rationale: This action brings a list of favorited stations from a user made list
-Specification: This action is performed when a user taps and selects the favorite station button
-VPs: User
-Non Functional requirements: Show all favorite stations in order of how many times they routed to it
+* Rationale: This action brings a list of favorited stations from a user made list
+* Specification: This action is performed when a user taps and selects the favorite station button
+* VPs: User
+* Non Functional requirements: Show all favorite stations in order of how many times they routed to it
 
 Viewpoint system mapping
 User
