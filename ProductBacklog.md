@@ -29,6 +29,7 @@ Data input
 * Geographic location
 * Station geographic location
 * Request for contact info
+
 Reference: User
 * Attributes: Geographic location, favorite stations
 * Events: Load location, search for stations, select station, display favorite stations
