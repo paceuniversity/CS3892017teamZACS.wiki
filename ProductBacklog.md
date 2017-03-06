@@ -12,23 +12,23 @@ Mei needs to contact her favorite charging station with an inquiry.
 **Part 3: VORD**
 
 Viewpoint identification – Viewpoints, services and constraints
-     Get location
-     View surrounding charging stations
-     Find route to charging station
-     Add charging station to favorites list
-     Access availability/other info of charging stations
+* Get location
+* View surrounding charging stations
+* Find route to charging station
+* Add charging station to favorites list
+* Access availability/other info of charging stations
 
 Viewpoint structuring
-     User
-          Control input 
-          Find location
-          Find charging station
-          Find route
-          Find contact information
+      User
+          * Control input 
+          * Find location
+          * Find charging station
+          * Find route
+          * Find contact information
      Data input
-          Geographic location
-          Station geographic location
-          Request for contact info
+          * Geographic location
+          * Station geographic location
+          * Request for contact info
 Reference: User
 * Attributes: Geographic location, favorite stations
 * Events: Load location, search for stations, select station, display favorite stations
