@@ -19,16 +19,16 @@ Viewpoint identification – Viewpoints, services and constraints
 * Access availability/other info of charging stations
 
 Viewpoint structuring
-      User
-          * Control input 
-          * Find location
-          * Find charging station
-          * Find route
-          * Find contact information
-     Data input
-          * Geographic location
-          * Station geographic location
-          * Request for contact info
+User
+* Control input 
+* Find location
+* Find charging station
+* Find route
+* Find contact information
+Data input
+* Geographic location
+* Station geographic location
+* Request for contact info
 Reference: User
 * Attributes: Geographic location, favorite stations
 * Events: Load location, search for stations, select station, display favorite stations
