@@ -19,7 +19,7 @@ Greenr is a mobile application designed to aid users in utilizing green energy a
 
 ## [Design](https://github.com/paceuniversity/CS3892017teamZACS/wiki/Content)
 
-## [Product Backlog](https://docs.google.com/spreadsheets/d/1SCs8RCbIe9i-7ySCI_qmjqvBm7kdSEiUsVgoUM3a5AQ/edit?ts=58bca371#gid=0)
+## [Product Backlog](https://github.com/paceuniversity/CS3892017teamZACS/wiki/ProductBacklog)
 
 ## [Proposal](https://github.com/paceuniversity/CS3892017teamZACS/wiki/Proposal)
 
