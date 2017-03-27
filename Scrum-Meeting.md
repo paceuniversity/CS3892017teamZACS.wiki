@@ -9,7 +9,7 @@
 **Arize**
 1. What did I accomplish yesterday?
 * Nothing
-2. hat will I do today?
+2. What will I do today?
 * Run Android studio and integrate Firebase
 3. What obstacles are impeding my progress?
 * Impediment - AMD Processor
@@ -17,7 +17,7 @@
 **Chris**
 1. What did I accomplish yesterday?
 * N/A
-2. at will I do today?
+2. What will I do today?
 * Run Android studio, database locations, integrate it into Firebase
 3. What obstacles are impeding my progress?
 * Chemistry
