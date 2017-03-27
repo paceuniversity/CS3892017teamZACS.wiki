@@ -8,7 +8,7 @@
 
 **Arize**
 1. What did I accomplish yesterday?
-* Nothing
+* Video chat meeting
 2. What will I do today?
 * Run Android studio and integrate Firebase
 3. What obstacles are impeding my progress?
@@ -16,7 +16,7 @@
 
 **Chris**
 1. What did I accomplish yesterday?
-* N/A
+* Grou meeting
 2. What will I do today?
 * Run Android studio, database locations, integrate it into Firebase
 3. What obstacles are impeding my progress?
