@@ -21,6 +21,8 @@ Greenr is a mobile application designed to aid users in utilizing green energy a
 
 ## [Scrum Meeting #1](https://github.com/paceuniversity/CS3892017teamZACS/wiki/Scrum-Meeting)
 
+## [Scrum Meeting #2] (https://github.com/paceuniversity/CS3892017teamZACS/wiki/Scrum-Meeting-%232)
+
 ## [Architecture and Design](https://github.com/paceuniversity/CS3892017teamZACS/wiki/Architecture-and-Design)
 
 ## [Design](https://github.com/paceuniversity/CS3892017teamZACS/wiki/Content)
