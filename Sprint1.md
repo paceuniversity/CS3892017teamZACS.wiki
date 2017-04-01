@@ -1,8 +1,8 @@
 # Sprint 1 
 ***
 
-## Total Amount of hours = 80 hours 
- 1. Learn and Do Research on Baidu
+## Total Amount of hours = 80 hours                  User Story  
+ 1. Learn and Do Research on Baidu 
 1. Get List of Charging Stations 
 1. Integrate Baidu API into Android Studio 
 1. Integrate with the Front-End
