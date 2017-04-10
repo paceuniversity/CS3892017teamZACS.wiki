@@ -60,6 +60,4 @@ Route to station
 Display station info
 Display favorite stations 
 
-
-
-https://docs.google.com/spreadsheets/d/1SCs8RCbIe9i-7ySCI_qmjqvBm7kdSEiUsVgoUM3a5AQ/edit?ts=58bca371#gid=0
+[View Official Product Backlog (in Excel Format)](https://docs.google.com/spreadsheets/d/1SCs8RCbIe9i-7ySCI_qmjqvBm7kdSEiUsVgoUM3a5AQ/edit?ts=58bca371#gid=0)
