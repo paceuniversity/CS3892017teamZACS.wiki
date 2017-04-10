@@ -1,4 +1,4 @@
-## [Scrum Meeting #1](https://github.com/paceuniversity/CS3892017teamZACS/wiki/Scrum-Meeting)
+## [Scrum Meeting #1](https://docs.google.com/document/d/1DohYrrcH_Oq9JZLeKu3_ieDxf4PcPPH2kypQIhWNGvk/)
 
 ## [Scrum Meeting #2](https://docs.google.com/document/d/1rUNR7qktQHijHLJpBsw62MMcTMzmuel80zRxTyAylzc/)
 
