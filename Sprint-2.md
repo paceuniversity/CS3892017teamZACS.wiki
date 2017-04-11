@@ -1,4 +1,4 @@
-## Total Amount of hours = &&             
+## Total Amount of hours = 67             
 20. Do Maintenance on Splash Screen | **3hrs** |**High Priority**| **US1** | **Task 1**
 1. Edit Logo and App Icon | **2hrs** |**Medium Priority**| **US1** | **Task 2**
 1. Clean up Main Activity Screen | **3hrs** |**High Priority**| **US1** | **Task 3** 
