@@ -18,3 +18,7 @@
 1. Create navigation and menu | **4hrs** |**High Priority**| **US3** |
 1. Create "Favorites" Dropdown | **4hrs** |**High Priority**| **US3** |
 1. Testing | **3hrs** | **US3** |
+
+##Scrums
+
+[Scrum Meeting #4](https://docs.google.com/document/d/1IkRnuB3ICestDVtpsySfkWP_LpE2a3R0j5jtn3ZgSqs/)
