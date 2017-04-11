@@ -27,4 +27,4 @@
 
 ## Demo and Retrospective
 
-[Found Here](https://docs.google.com/document/d/10RAaxf27Gq2Z41N79udA-_52NvShkUKNo5q2xKzPje0/edit)
+[Click here to view document](https://docs.google.com/document/d/10RAaxf27Gq2Z41N79udA-_52NvShkUKNo5q2xKzPje0/edit)
