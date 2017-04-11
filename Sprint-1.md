@@ -20,6 +20,14 @@
 1. Testing | **3hrs** | **US3** |
 
 ***
+## Scrums
+
+[Scrum Meeting #1](https://docs.google.com/document/d/1DohYrrcH_Oq9JZLeKu3_ieDxf4PcPPH2kypQIhWNGvk/)
+
+[Scrum Meeting #2](https://docs.google.com/document/d/1rUNR7qktQHijHLJpBsw62MMcTMzmuel80zRxTyAylzc/)
+
+[Scrum Meeting #3](https://docs.google.com/document/d/1J3ODg0cQLNNqAxCQnZaicF6KajW_rKXaLERS5O-6ipQ/)
+
 ## Demo and Retrospective
 
 [Found Here](https://docs.google.com/document/d/10RAaxf27Gq2Z41N79udA-_52NvShkUKNo5q2xKzPje0/edit)
