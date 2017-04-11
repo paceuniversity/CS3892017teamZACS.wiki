@@ -1,7 +1,7 @@
 ## Total Amount of hours = 80 hours                   
- 1. Learn and Do Research on Baidu | **6hrs** |**High Priority**| **US1** | 
+ 1. Learn and Do Research on Baidu | **6hrs** |**High Priority**| **US1** | - Shane
 1. Get List of Charging Stations | **4hrs** |**High Priority**| **US1** | 
-1. Integrate Baidu API into Android Studio | **11hrs** |**High Priority**| **US1** |
+1. Integrate Baidu API into Android Studio | **11hrs** |**High Priority**| **US1** | - Shane
 1. Integrate with the Front-End | **6hrs** |**High Priority**| **US1** |
 1. Testing | **5hrs** | **US1** |
 1. Learn and do research on Firebase | **6hrs** |**High Priority**| **US2** | - Arizé
