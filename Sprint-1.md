@@ -9,9 +9,9 @@
 1. Add favorite charging station table | **2hrs** |**High Priority**| **US2** |
 1. Connect Firebase with Android Studio | **11hrs** |**High Priority**| **US2** | - Arizé
 1. Testing | **3hrs** | **US2**|
-1. Do Mockups and Wireframes | **4hrs** |**High Priority**| **US3** | 
-1. Design Logo | **4hrs** |**Medium Priority**| **US3** |
-1. Create Splash Page | **3hrs** |**Medium Priority**| **US3** |
+1. Do Mockups and Wireframes | **4hrs** |**High Priority**| **US3** | - Zakiya
+1. Design Logo | **4hrs** |**Medium Priority**| **US3** | - Zakiya
+1. Create Splash Page | **3hrs** |**Medium Priority**| **US3** | - Zakiya
 1. Create navigation and menu | **4hrs** |**High Priority**| **US3** |
 1. Create "Favorites" Dropdown | **4hrs** |**High Priority**| **US3** |
 1. Testing | **3hrs** | **US3** |
