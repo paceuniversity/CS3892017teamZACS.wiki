@@ -1,16 +1,17 @@
-# Sprint 1 
+# Sprint 2
 ***
 
-## Total Amount of hours = 80 hours                   
-3. Learn and Do Research on Baidu | **6hrs** |**High Priority**| **US1** |
-1. Get List of Charging Stations | **4hrs** |**High Priority**| **US1** | 
-1. Integrate Baidu API into Android Studio | **11hrs** |**High Priority**| **US1** |
-1. Integrate with the Front-End | **6hrs** |**High Priority**| **US1** |
-1. Testing | **5hrs** | **US1** |
-1. Learn and do research on Firebase | **6hrs** |**High Priority**| **US2** | - Arizé
-1. Add charging station table | **4hrs** |**High Priority**| **US2** |
-1. Add favorite charging station table | **2hrs** |**High Priority**| **US2** |
-1. Connect Firebase with Android Studio | **11hrs** |**High Priority**| **US2** | - Arizé
+## Total Amount of hours = &&                   
+20. Do Maintenance on Splash Screen | **3hrs** |**High Priority**| **US1** | **Task 1**
+1. Edit Logo and App Icon | **2hrs** |**Medium Priority**| **US1** | **Task 2**
+1. Clean up Main Activity Screen | **3hrs** |**High Priority**| **US1** | **Task 3** 
+1. Link Favorites Screen to Map | **3hrs** |**High Priority**| **US1** | **Task 4** ----
+1. Create add and delete feature on Favorites screen | **3hrs** | **Medium Priority**| **US1** | **Task 5**
+1. Add a brief walk-through of app usage | **3hrs** |**Low Priority**| **US1** |**Task 6**
+1. Testing | **3hrs** |**High Priority**| **US1** | **Task 7** 
+1. Conduct research on Open Charge map API | **4hrs** |**High Priority**| **US2** | **Task 1**
+1. Implement OpenCharge map on Android Studio | **8hrs** |**High Priority**| **US2** | **Task 2**
+
 1. Testing | **3hrs** | **US2**|
 1. Do Mockups and Wireframes | **4hrs** |**High Priority**| **US3** | - Zakiya
 1. Design Logo | **4hrs** |**Medium Priority**| **US3** | - Zakiya
