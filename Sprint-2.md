@@ -18,7 +18,3 @@
 1. Create navigation and menu | **4hrs** |**High Priority**| **US3** |
 1. Create "Favorites" Dropdown | **4hrs** |**High Priority**| **US3** |
 1. Testing | **3hrs** | **US3** |
-
-***
-
-Sprint 1 Summary: [Found Here](https://docs.google.com/document/d/10RAaxf27Gq2Z41N79udA-_52NvShkUKNo5q2xKzPje0/edit)
