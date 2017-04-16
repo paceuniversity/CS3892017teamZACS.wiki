@@ -23,3 +23,7 @@
 ## Scrums
 
 [Scrum Meeting #4](https://docs.google.com/document/d/1IkRnuB3ICestDVtpsySfkWP_LpE2a3R0j5jtn3ZgSqs/)
+
+[Scrum Meeting #5](https://docs.google.com/document/d/1bX3ZFdrRcDFkgc3nY_v7GuiEcf41YTEegzvOz-nU9UM/)
+
+[Scrum Meeting #6](https://docs.google.com/document/d/1yqQoyAEfilI-0CY4GONkcFHOQEdEj_A9SMs3KHAJQto)
