@@ -27,3 +27,5 @@
 [Scrum Meeting #5](https://docs.google.com/document/d/1bX3ZFdrRcDFkgc3nY_v7GuiEcf41YTEegzvOz-nU9UM/)
 
 [Scrum Meeting #6](https://docs.google.com/document/d/1yqQoyAEfilI-0CY4GONkcFHOQEdEj_A9SMs3KHAJQto)
+
+[Scrum Meeting #7](https://docs.google.com/document/d/1iG2WOVkeWZei-RCev3h6i81XkQM2iiPBPrULpzc1aKo/edit)
