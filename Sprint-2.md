@@ -29,3 +29,7 @@
 [Scrum Meeting #6](https://docs.google.com/document/d/1yqQoyAEfilI-0CY4GONkcFHOQEdEj_A9SMs3KHAJQto)
 
 [Scrum Meeting #7](https://docs.google.com/document/d/1iG2WOVkeWZei-RCev3h6i81XkQM2iiPBPrULpzc1aKo/edit)
+
+##Demo and Retrospective
+
+[View Document](https://docs.google.com/document/d/1jODaeQGdZvvQr71ENOEEzv9bgd7p_7Kg-iEc75oFk0s/edit?usp=sharing)
