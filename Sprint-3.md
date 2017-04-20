@@ -1,4 +1,4 @@
-## Total Amount of hours = 67             
+## Total Amount of hours = 54              
 20. Do Maintenance on Splash Screen | **3hrs** |**High Priority**| **US1** | **Task 1** - Chris
 1. Edit Logo and App Icon | **2hrs** |**Medium Priority**| **US1** | **Task 2** - Zakiya
 1. Clean up Main Activity Screen | **3hrs** |**High Priority**| **US1** | **Task 3** - Zakiya
@@ -6,9 +6,6 @@
 1. Create add and delete feature on Favorites screen | **3hrs** | **Medium Priority**| **US1** | **Task 5** - Chris
 1. Add a brief walk-through of app usage | **3hrs** |**Low Priority**| **US1** |**Task 6** - Zakiya
 1. Testing the Map's functionality | **3hrs** |**High Priority**| **US1** | **Task 7** - Shane
-1. Conduct research on Open Charge map API | **4hrs** |**High Priority**| **US2** | **Task 1** - Shane
-1. Implement OpenCharge map on Android Studio | **8hrs** |**High Priority**| **US2** | **Task 2** -Arizé, Shane
-1. Integrate OpenCharge into UI | **4hrs** | **High Priority**| **US2**| **Task 3** - Chris
 1. Display charging station checkpoints | **4hrs** |**High Priority**| **US2** | **Task 4** - Shane
 1. Get Navigation between two points | **4hrs** |**High Priority**| **US2** | **Task 5** - Shane
 1. Testing the Database methods| **3hrs** |**High Priority**| **US2** | **Task 6**
