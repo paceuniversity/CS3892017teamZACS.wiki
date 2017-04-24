@@ -15,3 +15,5 @@
 1. Integrate Firebase with Open Charge | **4hrs** | **High Priority**| **US3** |  **Task 4** -Arizé
 1. App Reporting | **3hrs** | **Low Priority**| **US3** |  **Task 5** - Shane
 1. Testing other app functions | **3hrs** | **High Priority**| **US3** |  **Task 6** - Shane
+
+[Scrum Meeting 4/24](https://docs.google.com/document/d/1LPv2qSSJAODvKBXcnS-0JPDMFGwJiy4yS-wS3nlZ4tc/edit?usp=sharing)
