@@ -17,3 +17,5 @@
 1. Testing other app functions | **3hrs** | **High Priority**| **US3** |  **Task 6** - Shane
 
 [Scrum Meeting 4/24](https://docs.google.com/document/d/1LPv2qSSJAODvKBXcnS-0JPDMFGwJiy4yS-wS3nlZ4tc/edit?usp=sharing)
+
+[Scrum Meeting 4/26](https://docs.google.com/document/d/1A4BLy0CxiP-bvIruCLJ0pM1xD1iCP5aEFNtHQTz73S0/edit?usp=sharing)
