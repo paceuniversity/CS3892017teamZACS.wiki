@@ -1,7 +1,6 @@
 ## Total Amount of hours = 54              
-20. Do Maintenance on Splash Screen | **3hrs** |**High Priority**| **US1** | **Task 1** - Chris
-1. Edit Logo and App Icon | **2hrs** |**Medium Priority**| **US1** | **Task 2** - Zakiya
-1. Clean up Main Activity Screen | **3hrs** |**High Priority**| **US1** | **Task 3** - Zakiya
+
+22. Clean up Main Activity Screen | **3hrs** |**High Priority**| **US1** | **Task 3** - Zakiya
 1. Link Favorites Screen to Map | **3hrs** |**High Priority**| **US1** | **Task 4** - Zakiya
 1. Create add and delete feature on Favorites screen | **3hrs** | **Medium Priority**| **US1** | **Task 5** - Chris
 1. Add a brief walk-through of app usage | **3hrs** |**Low Priority**| **US1** |**Task 6** - Zakiya
