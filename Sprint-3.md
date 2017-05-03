@@ -1,5 +1,5 @@
 ## Total Amount of hours = 54              
-1. Link Favorites Screen to Map | **3hrs** |**High Priority**| **US1** | **Task 4** - Zakiya
+23. Link Favorites Screen to Map | **3hrs** |**High Priority**| **US1** | **Task 4** - Zakiya
 1. Create add and delete feature on Favorites screen | **3hrs** | **Medium Priority**| **US1** | **Task 5** - Chris
 1. Add a brief walk-through of app usage | **3hrs** |**Low Priority**| **US1** |**Task 6** - Zakiya
 1. Testing the Map's functionality | **3hrs** |**High Priority**| **US1** | **Task 7** - Shane
