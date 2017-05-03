@@ -1,9 +1,9 @@
 ## Total Amount of hours = 54              
 23. Link Favorites Screen to Map | **3hrs** |**High Priority**| **US1** | **Task 4** - Zakiya
-1. Create add and delete feature on Favorites screen | **3hrs** | **Medium Priority**| **US1** | **Task 5** - Chris
-1. Add a brief walk-through of app usage | **3hrs** |**Low Priority**| **US1** |**Task 6** - Zakiya
-1. Testing the Map's functionality | **3hrs** |**High Priority**| **US1** | **Task 7** - Shane
-1. Display charging station checkpoints | **4hrs** |**High Priority**| **US2** | **Task 4** - Shane
+24. Create add and delete feature on Favorites screen | **3hrs** | **Medium Priority**| **US1** | **Task 5** - Chris
+25. Add a brief walk-through of app usage | **3hrs** |**Low Priority**| **US1** |**Task 6** - Zakiya
+26. Testing the Map's functionality | **3hrs** |**High Priority**| **US1** | **Task 7** - Shane
+27. Display charging station checkpoints | **4hrs** |**High Priority**| **US2** | **Task 4** - Shane
 
 31. Get Navigation between two points | **4hrs** |**High Priority**| **US2** | **Task 5** - Shane
 1. Testing the Database methods| **3hrs** |**High Priority**| **US2** | **Task 6**
