@@ -4,7 +4,7 @@
 1. Add a brief walk-through of app usage | **3hrs** |**Low Priority**| **US1** |**Task 6** - Zakiya
 1. Testing the Map's functionality | **3hrs** |**High Priority**| **US1** | **Task 7** - Shane
 1. Display charging station checkpoints | **4hrs** |**High Priority**| **US2** | **Task 4** - Shane
-1. Get Navigation between two points | **4hrs** |**High Priority**| **US2** | **Task 5** - Shane
+31. Get Navigation between two points | **4hrs** |**High Priority**| **US2** | **Task 5** - Shane
 1. Testing the Database methods| **3hrs** |**High Priority**| **US2** | **Task 6**
 1. Firebase maintenance | **3hrs** |**High Priority**| **US3** |  **Task 1** -Arizé
 1. Store locations in Database | **4hrs** | **High Priority**| **US3** |  **Task 2** - Arizé
