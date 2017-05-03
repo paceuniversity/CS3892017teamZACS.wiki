@@ -9,8 +9,8 @@
 1. Testing the Database methods| **3hrs** |**High Priority**| **US2** | **Task 6**
 1. Firebase maintenance | **3hrs** |**High Priority**| **US3** |  **Task 1** -Arizé
 1. Store locations in Database | **4hrs** | **High Priority**| **US3** |  **Task 2** - Arizé
-1. Retrieve locations from database and display them on the app| **3hrs**|**High Priority**|**US3**|**Task 3** -Arizé
-1. Integrate Firebase with Open Charge | **4hrs** | **High Priority**| **US3** |  **Task 4** -Arizé
+----
+36. Integrate Firebase with Open Charge | **4hrs** | **High Priority**| **US3** |  **Task 4** -Arizé
 1. App Reporting | **3hrs** | **Low Priority**| **US3** |  **Task 5** - Shane
 1. Testing other app functions | **3hrs** | **High Priority**| **US3** |  **Task 6** - Shane
 
