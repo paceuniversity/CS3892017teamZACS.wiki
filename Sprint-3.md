@@ -19,3 +19,7 @@
 [Scrum Meeting 4/24](https://docs.google.com/document/d/1LPv2qSSJAODvKBXcnS-0JPDMFGwJiy4yS-wS3nlZ4tc/edit?usp=sharing)
 
 [Scrum Meeting 4/26](https://docs.google.com/document/d/1A4BLy0CxiP-bvIruCLJ0pM1xD1iCP5aEFNtHQTz73S0/edit?usp=sharing)
+
+## Demo and Retrospective
+
+[View Document](https://docs.google.com/document/d/1hLnuK93Up4un6GFtjFqzcYq7_IPnjybMQtDfSmsIVJM/edit?usp=sharing)
