@@ -18,7 +18,7 @@ Senior, BS CS, th03145n@pace.edu
 ## Description
 Greenr is a mobile application designed to aid users in utilizing green energy and proactive environmental practices.  Greenr will be made with a strong inclination towards electric vehicle usage, which is becoming popular in China.  The app will be made to locate nearby charging stations, servicing stations, and provide tips and informative pieces. 
 
-## [Apk](https://github.com/paceuniversity/CS3892017teamZACS/blob/master/app/app-debug.apk)
+## [Download Apk](https://github.com/paceuniversity/CS3892017teamZACS/blob/master/app/app-debug.apk)
 
 ## [Poster](https://docs.google.com/presentation/d/1zVLXkBk6LnaX459U6_WcUtb3OzK9sEu_7Iz7PPaFfS8/edit?usp=sharing)
 
